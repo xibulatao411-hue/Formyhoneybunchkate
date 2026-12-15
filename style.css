@@ -1,0 +1,384 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #fff4f7;
+    color: #654b56;
+}
+
+/* PASSWORD SCREEN */
+
+#lockScreen {
+    position: fixed;
+    inset: 0;
+    z-index: 10;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: linear-gradient(135deg, #ffe5ed, #fff5f7);
+    transition: opacity 0.8s ease, visibility 0.8s ease;
+}
+
+#lockScreen.hide {
+    opacity: 0;
+    visibility: hidden;
+}
+
+.lock-card {
+    width: 100%;
+    max-width: 380px;
+    text-align: center;
+    padding: 45px 28px;
+    background: rgba(255,255,255,0.75);
+    border: 1px solid #ffffff;
+    border-radius: 25px;
+    box-shadow: 0 15px 50px rgba(190, 115, 145, 0.12);
+}
+
+.heart {
+    font-size: 55px;
+    color: #e99ab5;
+    margin-bottom: 15px;
+}
+
+.small-text {
+    color: #b58b9b;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.lock-card h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    margin: 12px 0;
+    color: #bd7893;
+}
+
+.subtitle {
+    font-size: 13px;
+    margin-bottom: 25px;
+    color: #987d88;
+}
+
+input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #f1c5d4;
+    border-radius: 12px;
+    outline: none;
+    background: #fff9fb;
+    text-align: center;
+    font-size: 16px;
+    letter-spacing: 3px;
+    color: #765563;
+}
+
+input:focus {
+    border-color: #d88eaa;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    background: #d990aa;
+    color: white;
+    padding: 13px 22px;
+    border-radius: 30px;
+    font-family: inherit;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #c67896;
+    transform: translateY(-2px);
+}
+
+.lock-card button {
+    width: 100%;
+    margin-top: 15px;
+}
+
+#error {
+    margin-top: 15px;
+    color: #ce607c;
+    font-size: 12px;
+}
+
+/* CINEMATIC INTRO */
+
+#introScreen {
+    position: fixed;
+    inset: 0;
+    z-index: 9;
+    background: #21151c;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+}
+
+#introText {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(25px, 6vw, 42px);
+    color: #ffd9e5;
+    letter-spacing: 2px;
+    opacity: 0;
+    transition: opacity 1s ease;
+}
+
+#introText.show {
+    opacity: 1;
+}
+
+/* MAIN WEBSITE */
+
+#mainContent {
+    display: none;
+    opacity: 0;
+    max-width: 850px;
+    margin: auto;
+    padding: 25px 18px 50px;
+    transition: opacity 1.5s ease;
+}
+
+#mainContent.show {
+    display: block;
+    opacity: 1;
+}
+
+/* HERO */
+
+.hero {
+    text-align: center;
+    padding: 90px 15px 65px;
+}
+
+.top-label,
+.section-label {
+    color: #c58da1;
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: 700;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(35px, 7vw, 57px);
+    color: #bd7893;
+    margin: 22px 0 15px;
+    line-height: 1.2;
+}
+
+.hero p {
+    font-size: 14px;
+    color: #997d89;
+}
+
+.hero-heart {
+    font-size: 40px;
+    color: #df9ab2;
+    margin-top: 25px;
+}
+
+/* CONTENT CARDS */
+
+.content-card {
+    background: rgba(255,255,255,0.8);
+    border: 1px solid #f8dce5;
+    border-radius: 22px;
+    padding: 35px;
+    margin-bottom: 25px;
+    box-shadow: 0 10px 35px rgba(190, 115, 145, 0.07);
+    animation: fadeUp 0.8s ease both;
+}
+
+.content-card h2 {
+    font-family: 'Playfair Display', serif;
+    color: #bd7893;
+    font-size: 27px;
+    margin: 15px 0 22px;
+}
+
+.content-card p {
+    font-size: 14px;
+    line-height: 1.9;
+    color: #826c76;
+    margin-bottom: 17px;
+}
+
+.signature {
+    margin-top: 25px;
+    color: #b77a92 !important;
+    font-weight: 600;
+}
+
+/* SONGS */
+
+.description {
+    margin-bottom: 20px;
+}
+
+.song-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.song {
+    text-decoration: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px;
+    background: #fff3f7;
+    border: 1px solid #f5dce5;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.song:hover {
+    background: #ffe8ef;
+    transform: translateX(4px);
+}
+
+.song h3 {
+    font-size: 15px;
+    color: #a96783;
+    margin-bottom: 5px;
+}
+
+.song p {
+    font-size: 12px;
+    margin: 0;
+}
+
+.song span {
+    color: #bd7893;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* REASONS */
+
+.reason-box {
+    background: #fff1f5;
+    border: 1px solid #f3d4df;
+    border-radius: 18px;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 20px;
+}
+
+.reason-box span {
+    font-size: 11px;
+    color: #c28da1;
+    letter-spacing: 2px;
+}
+
+.reason-box h3 {
+    font-family: 'Playfair Display', serif;
+    color: #a96e87;
+    font-size: 21px;
+    line-height: 1.6;
+    margin: 20px 0;
+}
+
+.reason-box button {
+    margin-top: 10px;
+}
+
+/* FINAL NOTE */
+
+.note-card {
+    text-align: center;
+}
+
+.final-heart {
+    font-size: 55px;
+    color: #df9ab2;
+    margin: 25px 0 10px;
+}
+
+.note-card h3 {
+    font-family: 'Playfair Display', serif;
+    color: #bd7893;
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.note-card .ending {
+    font-size: 12px;
+    color: #b58b9b;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 35px 10px;
+    color: #b58b9b;
+}
+
+footer p {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+footer span {
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+/* ANIMATIONS */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    #mainContent {
+        padding: 12px 14px 35px;
+    }
+
+    .hero {
+        padding: 75px 10px 50px;
+    }
+
+    .content-card {
+        padding: 25px 20px;
+    }
+
+    .content-card h2 {
+        font-size: 24px;
+    }
+
+    .content-card p {
+        font-size: 13px;
+    }
+}
