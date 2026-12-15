@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Story I'd Choose Again ♡</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- PASSWORD SCREEN -->
+    <div id="lockScreen">
+        <div class="lock-card">
+            <div class="heart">♡</div>
+            <p class="small-text">A little something for you</p>
+            <h1>For Kate</h1>
+            <p class="subtitle">Enter the special date to continue.</p>
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Enter password"
+                maxlength="8"
+            >
+
+            <button onclick="unlock()">Open My Letter ♡</button>
+            <p id="error"></p>
+        </div>
+    </div>
+
+    <!-- CINEMATIC INTRO -->
+    <div id="introScreen">
+        <div class="intro-content">
+            <p id="introText"></p>
+        </div>
+    </div>
+
+    <!-- MAIN WEBSITE -->
+    <main id="mainContent">
+
+        <header class="hero">
+            <span class="top-label">A LITTLE PAGE FOR YOU</span>
+            <h1>The Story I'd Choose Again</h1>
+            <p>To my Kate, with sincerity. ♡</p>
+            <div class="hero-heart">♡</div>
+        </header>
+
+        <section class="content-card">
+            <span class="section-label">01 — A MESSAGE</span>
+            <h2>Something I Want You to Know</h2>
+
+            <p>
+                Kate, I know that lately, I haven't been giving you
+                as much time and attention as I wanted to. Things
+                have been a little busy on my end, and sometimes
+                I get caught up with everything happening around me.
+            </p>
+
+            <p>
+                But I hope you never mistake my busy days for a lack
+                of interest. I want you to know that my intentions
+                towards you are genuine. I'm serious about getting
+                to know you, understanding you, and discovering
+                more of the person you are.
+            </p>
+
+            <p>
+                I'm not here to rush anything or make you feel like
+                you owe me something. I simply want to be consistent,
+                make time for you, and show you through my actions
+                that I genuinely care.
+            </p>
+
+            <p>
+                I'm sorry for the moments when I made you feel
+                otherwise. I know words aren't everything, so I'll
+                do my best to make my actions speak for themselves.
+            </p>
+
+            <p>
+                Whatever happens, I hope we continue learning
+                about each other without pressure. I'd rather
+                take things sincerely than rush something beautiful.
+            </p>
+
+            <p class="signature">
+                Always with sincerity,<br>
+                Someone who genuinely wants to know you. ♡
+            </p>
+        </section>
+
+        <section class="content-card">
+            <span class="section-label">02 — OUR SOUNDTRACK</span>
+            <h2>Songs That Remind Me of You</h2>
+            <p class="description">
+                A few songs I'd love for you to listen to.
+            </p>
+
+            <div class="song-list">
+
+                <a href="https://open.spotify.com/search/Photograph%20Ed%20Sheeran"
+                   target="_blank" class="song">
+                    <div>
+                        <h3>Photograph</h3>
+                        <p>Ed Sheeran</p>
+                    </div>
+                    <span>Listen ♫</span>
+                </a>
+
+                <a href="https://open.spotify.com/search/Peace%20Bruno%20Major"
+                   target="_blank" class="song">
+                    <div>
+                        <h3>Peace</h3>
+                        <p>Bruno Major</p>
+                    </div>
+                    <span>Listen ♫</span>
+                </a>
+
+                <a href="https://open.spotify.com/search/Place%20We%20Wont%20Walk%20Bruno%20Major"
+                   target="_blank" class="song">
+                    <div>
+                        <h3>Place We Won't Walk</h3>
+                        <p>Bruno Major</p>
+                    </div>
+                    <span>Listen ♫</span>
+                </a>
+
+            </div>
+        </section>
+
+        <section class="content-card">
+            <span class="section-label">03 — A LITTLE REMINDER</span>
+            <h2>365 Reasons</h2>
+            <p>
+                There are countless little things worth appreciating
+                about you. Here's a reminder that getting to know
+                you is something I genuinely value.
+            </p>
+
+            <div class="reason-box">
+                <span id="reasonNumber">01 / 365</span>
+                <h3 id="reasonText">
+                    Because there's always something new to appreciate about you.
+                </h3>
+                <button onclick="nextReason()">Another Reason ♡</button>
+            </div>
+        </section>
+
+        <section class="content-card">
+            <span class="section-label">04 — LOOKING FORWARD</span>
+            <h2>What I Hope For</h2>
+
+            <p>
+                I don't know exactly what the future holds,
+                but I hope we get to create more meaningful
+                moments together.
+            </p>
+
+            <p>
+                More conversations, more laughter, more memories,
+                and more opportunities to understand each other.
+            </p>
+
+            <p>
+                No expectations to rush. Just two people
+                choosing to be genuine with one another.
+            </p>
+        </section>
+
+        <section class="content-card note-card">
+            <span class="section-label">05 — ONE LAST THING</span>
+            <h2>A Little Note for You</h2>
+
+            <p>
+                Kate, thank you for being someone worth knowing.
+                I hope this little page reminds you that someone
+                out here genuinely appreciates your presence.
+            </p>
+
+            <p>
+                Take your time, enjoy the little things,
+                and never feel pressured to be anything other
+                than yourself.
+            </p>
+
+            <div class="final-heart">♡</div>
+            <h3>Found my Kate.</h3>
+            <p class="ending">Made with sincerity, just for you.</p>
+        </section>
+
+        <footer>
+            <p>For Kate ♡</p>
+            <span>December 8, 2026</span>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
